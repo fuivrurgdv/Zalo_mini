@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404529188112",
+    "project_id": "zalomini-c5adb",
+    "storage_bucket": "zalomini-c5adb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404529188112:android:c4c806d2f1112b1002a995",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzAJHdkoS763z1OxoIN8EVIdrAq_wsSHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
